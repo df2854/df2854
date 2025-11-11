@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=300&section=header&text=Hi%20there%20%F0%9F%A4%97)
+![header](https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Hi%20there%20%F0%9F%A4%97)
 
 <!--
 **df2854/df2854** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
